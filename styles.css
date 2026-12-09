@@ -85,3 +85,17 @@ a:focus-visible{outline:3px solid #A87835;outline-offset:4px}
 .services[id],.approach[id]{scroll-margin-top:140px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.topology-pulses line,.status-dot{animation:none}.btn{transition:none}}
+
+/* Continuous forest-green palette */
+.hero h1{color:#F7F4EC}
+.services{background:#103826;color:#F7F4EC}
+.publications{background:#1D4432}
+.approach{background:#103826;color:#F7F4EC}
+.services .eyebrow,.approach .eyebrow,.service-number{color:#D4BA8B}
+.section-heading p,.approach-copy p,.service-card p{color:#C1D0C0}
+.service-card{background:#1D4432;border-color:#52735D}
+.publications .service-card{background:#29523D;border-color:#66866F}
+.featured-product{border-color:#78927B}
+.service-card .btn-primary{background:#D4BA8B;color:#012A1A}
+.service-card .btn-primary:hover{background:#E4CDA4}
+.cta{background:#0B3323}
