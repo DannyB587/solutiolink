@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="SolutioLink provides network engineering, infrastructure consulting, and security assessments for small and midsize organizations." />
-  <title>SolutioLink | Network Engineering & Infrastructure Consulting</title>
+  <meta name="description" content="SolutioLink develops practical networking software and technical educational resources for IT professionals and aspiring network engineers." />
+  <title>SolutioLink | Networking Software & Technical Education</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20260810-2" />
+  <link rel="stylesheet" href="styles.css?v=20261208-1" />
 </head>
 <body>
   <header class="site-header">
@@ -17,7 +17,7 @@
         <span class="brand-mark">SL</span>
         <span class="brand-name">SolutioLink</span>
       </a>
-      <a class="nav-cta" href="mailto:hello@solutiolink.com">Start a conversation</a>
+      <nav class="product-nav" aria-label="Main navigation"><a href="#software">Software</a><a href="#publications">Publications</a><a href="#about">About</a></nav>
     </div>
   </header>
 
@@ -25,15 +25,14 @@
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Network Engineering & Infrastructure Consulting</p>
-          <h1>Clearer networks.<br>Stronger infrastructure.</h1>
+          <p class="eyebrow">Networking Software & Technical Education</p>
+          <h1>Built for<br>network engineers.</h1>
           <p class="hero-text">
-            SolutioLink helps small and midsize organizations design, troubleshoot,
-            modernize, secure, and operate the network infrastructure their business depends on.
+            Practical networking tools and focused technical education for IT professionals and aspiring network engineers.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="mailto:hello@solutiolink.com">Talk about your network</a>
-            <a class="btn btn-secondary" href="#services">View services</a>
+            <a class="btn btn-primary" href="#software">Explore software</a>
+            <a class="btn btn-secondary" href="#publications">Browse books</a>
           </div>
         </div>
 
@@ -91,70 +90,60 @@
       </div>
     </section>
 
-    <section class="services" id="services">
+    <section class="services" id="software">
       <div class="container">
-        <p class="eyebrow">What we do</p>
+        <p class="eyebrow">SolutioLink Software</p>
         <div class="section-heading">
-          <h2>Practical engineering for business-critical networks.</h2>
-          <p>
-            Focused engagements, clear recommendations, and hands-on technical execution
-            without the overhead of a large consulting firm.
-          </p>
+          <h2>Practical tools for everyday networking.</h2>
+          <p>Purpose-built utilities designed to make network diagnostics and troubleshooting simpler.</p>
         </div>
-
         <div class="service-grid">
-          <article class="service-card">
-            <span class="service-number">01</span>
-            <h3>Network Engineering</h3>
-            <p>
-              Routing, switching, segmentation, connectivity, troubleshooting, and
-              infrastructure design for growing environments.
-            </p>
+          <article class="service-card featured-product">
+            <span class="service-number">IN DEVELOPMENT</span>
+            <h3>PingXT</h3>
+            <p>A focused network connectivity diagnostic utility for investigating reachability and latency.</p>
+            <a class="btn btn-primary product-link" href="https://pingxt.solutiolink.com/">Explore PingXT</a>
           </article>
-
           <article class="service-card">
-            <span class="service-number">02</span>
-            <h3>Infrastructure Assessments</h3>
-            <p>
-              Review the current environment, identify risks and bottlenecks, and turn
-              findings into a prioritized improvement plan.
-            </p>
-          </article>
-
-          <article class="service-card">
-            <span class="service-number">03</span>
-            <h3>Security & NIST Assessments</h3>
-            <p>
-              Evaluate security practices against established NIST guidance, identify gaps
-              and risk, and provide a practical, prioritized remediation roadmap.
-            </p>
-          </article>
-
-          <article class="service-card">
-            <span class="service-number">04</span>
-            <h3>Modernization & Support</h3>
-            <p>
-              Improve aging or unreliable infrastructure, document the environment, and
-              establish a cleaner operational baseline.
-            </p>
+            <span class="service-number">PLANNED</span>
+            <h3>More tools in the pipeline</h3>
+            <p>TraceXT, PortXT, ConfigWatch and a student-focused router troubleshooter are planned projects exploring path diagnostics, port reachability, configuration drift and hands-on learning.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="approach">
+    <section class="services publications" id="publications">
+      <div class="container">
+        <p class="eyebrow">SolutioLink Press</p>
+        <div class="section-heading">
+          <h2>Learn the technology. Build the skill.</h2>
+          <p>Focused certification review guides and technical publications that emphasize clarity and practical understanding.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card featured-product">
+            <span class="service-number">PUBLISHED · N10-009</span>
+            <h3>The Night Before: Network+</h3>
+            <p>By Daniel S. Boyd, CCNP Enterprise. A last-minute review guide with 25 technical chapters, quick-reference tables, practical scenarios and 50 original practice questions with answer explanations.</p>
+            <a class="btn btn-primary product-link" href="https://www.amazon.com/s?k=The+Night+Before+Network%2B+Daniel+S+Boyd">Find on Amazon</a>
+          </article>
+          <article class="service-card">
+            <span class="service-number">NEXT PUBLICATION</span>
+            <h3>ENARSI: By the Blueprint</h3>
+            <p>A planned objective-by-objective study guide for advanced routing and services, with practical configurations, verification and troubleshooting examples.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="approach" id="about">
       <div class="container approach-grid">
         <div>
-          <p class="eyebrow">The approach</p>
-          <h2>Understand first. Change second.</h2>
+          <p class="eyebrow">About SolutioLink</p>
+          <h2>Understand the fundamentals. Apply them in practice.</h2>
         </div>
         <div class="approach-copy">
-          <p>
-            SolutioLink starts with the actual business need and the actual network state.
-            The goal is not to sell unnecessary complexity. It is to make infrastructure
-            easier to understand, more reliable to operate, and better aligned with what
-            the organization needs next.
-          </p>
+          <p>Founded by Daniel S. Boyd, CCNP Enterprise, SolutioLink develops practical networking tools and technical educational resources for IT professionals and aspiring network engineers. Our mission is simple: make networking easier to learn, operate and troubleshoot.</p>
         </div>
       </div>
     </section>
@@ -162,8 +151,8 @@
     <section class="cta">
       <div class="container cta-inner">
         <div>
-          <p class="eyebrow">Greater Boston + Remote</p>
-          <h2>Have a network problem worth solving?</h2>
+          <p class="eyebrow">Get in touch</p>
+          <h2>Questions, feedback or ideas?</h2>
         </div>
         <a class="btn btn-primary btn-light" href="mailto:hello@solutiolink.com">hello@solutiolink.com</a>
       </div>
@@ -173,7 +162,7 @@
   <footer>
     <div class="container footer-inner">
       <span>© 2026 SolutioLink. All rights reserved.</span>
-      <span>Network Engineering & Infrastructure Consulting</span>
+      <span>Networking Software & Technical Education</span>
     </div>
   </footer>
 </body>
