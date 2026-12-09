@@ -1,6 +1,6 @@
 # SolutioLink
 
-Static website for SolutioLink Network Engineering & Infrastructure Consulting.
+Static website for SolutioLink, an independent networking software and technical education company. Features SolutioLink Software and SolutioLink Press.
 
 ## GitHub Pages
 
@@ -12,4 +12,6 @@ Intended domain: `solutiolink.com`
 
 Before launch, make sure `hello@solutiolink.com` exists or forwards correctly.
 
-Deployment refresh: 2026-08-10.
+Content refresh: 2026-12-08.
+
+The Network+ book currently links to an Amazon search; replace it with the direct product listing when the ASIN is available.
