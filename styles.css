@@ -99,3 +99,10 @@ a:focus-visible{outline:3px solid #A87835;outline-offset:4px}
 .service-card .btn-primary{background:#D4BA8B;color:#012A1A}
 .service-card .btn-primary:hover{background:#E4CDA4}
 .cta{background:#0B3323}
+
+/* Engraved artwork, blended into the forest-green hero */
+.hero{background:#012A1A}
+.hero-grid{grid-template-columns:1fr 1.15fr;gap:36px}
+.hero-art{margin:0;min-width:0;position:relative;isolation:isolate}
+.hero-art img{display:block;width:100%;height:auto;mask-image:radial-gradient(ellipse at center,#000 55%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse at center,#000 55%,transparent 100%)}
+@media(max-width:820px){.hero-grid{grid-template-columns:1fr;gap:24px}.hero-art{width:min(100%,680px);margin-inline:auto}}
